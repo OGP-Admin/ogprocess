@@ -11,7 +11,8 @@ function navItems(t: (k: string) => string) {
   return [
     { href: "/about", label: t("nav.about") },
     { href: "/services", label: t("nav.services") },
-    { href: "/hub", label: t("nav.hub") },
+    // Employee portal disabled 2026-12-10 (contractors only). Re-enable: restore this line.
+    // { href: "/hub", label: t("nav.hub") },
   ];
 }
 

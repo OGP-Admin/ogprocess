@@ -41,7 +41,8 @@ const LABOR_LAW_POSTERS = [
   { label: "TX Workplace Violence Notice (2024)", href: "https://www.twc.texas.gov/sites/default/files/fdcm/docs/workplace-violence-poster-twc.pdf", tag: "Texas" },
 ];
 
-//const SAFETY_RESOURCES = [
+// Safety links hidden (May 2026). Uncomment entries to show them again.
+const SAFETY_RESOURCES: { label: string; href: string }[] = [
   //{ label: "OSHA H2S Safety — Oil & Gas eTool", href: "https://www.osha.gov/etools/oil-and-gas/general-safety/h2s-monitoring" },
   //{ label: "OSHA H2S Fact Sheet (PDF)", href: "https://www.osha.gov/sites/default/files/publications/OSHA4204.pdf" },
   //{ label: "Find a Certified OSHA Trainer", href: "https://www.osha.gov/training/outreach/find-a-trainer" },

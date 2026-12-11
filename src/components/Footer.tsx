@@ -25,9 +25,10 @@ export function Footer() {
             </a>
           </div>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-1 text-xs text-[var(--photo-dim)]">
+            {/* Employee portal link disabled 2026-12-10 (contractors only).
             <Link href="/hub" className="nav-link-slide transition-colors hover:text-[var(--photo-muted)]">
               {t("footer.employeeHub")}
-            </Link>
+            </Link> */}
             <Link href="/privacy" className="nav-link-slide transition-colors hover:text-[var(--photo-muted)]">
               {t("footer.privacy")}
             </Link>
