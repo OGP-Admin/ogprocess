@@ -119,103 +119,103 @@ const pillarsEn: ServicePillar[] = [
 const pillarsEs: ServicePillar[] = [
   {
     id: "advisory",
-    title: "Asesoría estratégica, técnica y de seguridad de proceso",
+    title: "Asesoría Estratégica, Técnica y de Seguridad de Proceso",
     intro:
       "Factibilidad, selección de tecnología, optimización de proceso y seguridad de proceso — las decisiones que definen la economía del proyecto, el cumplimiento y el riesgo antes y durante la ingeniería.",
     imageAlt: "Planta de procesamiento de petróleo Preemraff Lysekil",
     items: [
       {
-        name: "Estudios de factibilidad",
+        name: "Estudios de Factibilidad",
         detail:
           "Definición de bases de proceso, rendimientos, servicios y marco capex/opex para decisiones de inversión tempranas.",
       },
       {
-        name: "Evaluación de tecnología",
+        name: "Evaluación de Tecnología",
         detail:
-          "Evaluación comparativa de rutas de proceso licenciadas y de arte abierto con gestión de interfaz con licenciantes.",
+          "Evaluación comparativa de rutas de proceso licenciadas y no licenciadas con gestión de interfaz con licenciantes.",
       },
       {
-        name: "Optimización de proceso",
+        name: "Optimización de Procesos",
         detail: "Eliminación de cuellos de botella, análisis de sensibilidad y desarrollo de casos operativos alineados a objetivos de producción.",
       },
       {
-        name: "Apoyo en selección de licenciante",
+        name: "Apoyo en Selección de Licenciante",
         detail: "Evaluación técnica, revisión de ofertas y evaluación de garantías de desempeño de proceso.",
       },
       {
-        name: "Revisión de seguridad de proceso",
+        name: "Revisión de Seguridad de Proceso",
         detail: "Preparación de HAZOP, revisión de salvaguardas y apoyo en verificación de sistemas de alivio.",
       },
       {
-        name: "Estudios de confiabilidad y operabilidad",
+        name: "Estudios de Confiabilidad y Operabilidad",
         detail: "Análisis de modos de falla y desarrollo de procedimientos operativos para mejorar la confiabilidad del activo.",
       },
     ],
   },
   {
     id: "engineering",
-    title: "Ingeniería y diseño",
+    title: "Ingeniería y Diseño",
     intro:
-      "Ingeniería de proceso rigurosa desde diseño conceptual hasta detalle — balances de materia y energía, simulación, FEED y entregables listos para construcción.",
+      "Ingeniería de procesos rigurosa desde diseño conceptual hasta detalle — balances de materia y energía, simulación, FEED y entregables listos para construcción.",
     imageAlt: "Refinería Irving Oil",
     items: [
       {
-        name: "Ingeniería conceptual y pre-FEED",
+        name: "Ingeniería Conceptual y Pre-FEED",
         detail: "Diagramas de bloque, descripciones de proceso y documentos de bases de diseño que enmarcan el alcance de capital.",
       },
       {
-        name: "Simulación de proceso",
+        name: "Simulación de Procesos",
         detail: "Simulación en estado estacionario y dinámica que apoya diseño, seguridad y objetivos de optimización.",
       },
       {
-        name: "Ingeniería básica (FEED)",
+        name: "Ingeniería Básica (FEED)",
         detail: "P&IDs, hojas de datos de equipos, balances de servicios y documentación de interfaz para paquetes de sanción.",
       },
       {
-        name: "Ingeniería de detalle",
+        name: "Ingeniería de Detalle",
         detail:
-          "Entregables de ingeniería de proceso listos para construcción, coordinados con disciplinas mecánica, civil e instrumentación.",
+          "Entregables de ingeniería de procesos listos para construcción, coordinados con disciplinas mecánica, civil e instrumentación.",
       },
     ],
   },
   {
     id: "execution",
-    title: "Apoyo a la ejecución de proyectos",
+    title: "Apoyo a la Ejecución de Proyectos",
     intro:
-      "Revisión de adquisiciones, asistencia en puesta en marcha y asesoría en construcción — manteniendo el intento de proceso durante la fase de obra.",
+      "Revisión de procura, asistencia en comisionado y asesoría en construcción — manteniendo el intento de proceso durante la fase de obra.",
     imageAlt: "Construcción de planta de proceso",
     items: [
       {
-        name: "Apoyo técnico a adquisiciones",
+        name: "Apoyo Técnico en Procura",
         detail: "Revisión de especificaciones de equipos, evaluación técnica de ofertas de proveedores y alineación de requisiciones de materiales.",
       },
       {
-        name: "Apoyo de ingeniería en construcción",
+        name: "Apoyo de Ingeniería en Construcción",
         detail: "Respuesta a RFI, resolución de consultas de campo y revisión de empalmes de proceso durante la construcción.",
       },
       {
-        name: "Precomisionamiento y comisionamiento",
+        name: "Precomisionado y Comisionado",
         detail: "Revisión de completitud de sistemas, apoyo en listas de pendientes y verificación de preparación para arranque.",
       },
       {
-        name: "Arranque y preparación operativa",
+        name: "Arranque y Preparación Operativa",
         detail: "Desarrollo de procedimientos operativos, apoyo a capacitación de operadores y asesoría en arranque inicial.",
       },
     ],
   },
   {
     id: "optimization",
-    title: "Optimización y desempeño",
+    title: "Optimización y Desempeño",
     intro:
       "Eliminación de cuellos de botella, mejora de rendimiento y optimización de producción para activos en operación — maximizando el valor de la infraestructura existente.",
     imageAlt: "Unidades de procesamiento en refinería",
     items: [
       {
-        name: "Estudios de eliminación de cuellos de botella",
+        name: "Estudios de Eliminación de Cuellos de Botella",
         detail: "Identificación de restricciones, análisis hidráulico y opciones de ampliación eficientes en capital.",
       },
       {
-        name: "Optimización de producción",
+        name: "Optimización de Producción",
         detail: "Definición de envolvente operativa, mejora de rendimiento y análisis de eficiencia energética.",
       },
     ],
@@ -232,12 +232,12 @@ const energyEn: EnergyTile[] = [
 ];
 
 const energyEs: EnergyTile[] = [
-  { name: "Diésel renovable y SAF", detail: "Ingeniería de coprocesamiento y unidades dedicadas" },
-  { name: "Producción de hidrógeno", detail: "Apoyo de proceso en SMR, ATR y electrólisis" },
-  { name: "Gas natural renovable (RNG)", detail: "Upgrade de biogás e ingeniería de interconexión" },
-  { name: "Residuo a energía", detail: "Diseño de proceso de conversión térmica y química" },
-  { name: "Neumáticos y plásticos a combustible", detail: "Integración de pirólisis e hidrotratamiento" },
-  { name: "Integración de captura de carbono", detail: "Integración de proceso y apoyo en sistemas de absorción" },
+  { name: "Diésel Renovable y Combustible Sostenible de Aviación (SAF)", detail: "Ingeniería de coprocesamiento y unidades dedicadas" },
+  { name: "Producción de Hidrógeno", detail: "Apoyo de proceso en SMR, ATR y electrólisis" },
+  { name: "Gas Natural Renovable (RNG)", detail: "Recolección y mejora de biogás e ingeniería de interconexión" },
+  { name: "Conversión de Residuos a Energía", detail: "Diseño de proceso de conversión térmica y química" },
+  { name: "Reciclaje de Neumáticos y Plásticos a Combustible", detail: "Integración de pirólisis e hidrotratamiento" },
+  { name: "Integración de Captura de Carbono", detail: "Integración de proceso y apoyo en sistemas de absorción" },
 ];
 
 const industryEn: IndustryCol[] = [
@@ -274,17 +274,17 @@ const industryEs: IndustryCol[] = [
     desc: "Instalaciones cercanas al pozo y procesamiento inicial — confiabilidad y operabilidad desde el primer día.",
     items: [
       "Separación de crudo, desalado y estabilización",
-      "Endulzamiento y deshidratación de gas",
+      "Tratamiento de gas ácido y deshidratación",
       "Compresión y almacenamiento",
-      "Instalaciones de producción temprana",
+      "Instalaciones de producción temporal",
     ],
   },
   {
     sector: "Midstream",
-    desc: "Activos de ductos y procesamiento que conectan la producción con el mercado.",
+    desc: "Plantas y facilidades que conectan la producción con el mercado.",
     items: [
       "Procesamiento de gas y recuperación de NGL",
-      "Tratamiento en ductos",
+      "Tratamiento de oleoductos y gasoductos",
       "Instalaciones e interfaces LNG",
       "Ingeniería de interconexión y compresión",
     ],
@@ -293,8 +293,8 @@ const industryEs: IndustryCol[] = [
     sector: "Downstream",
     desc: "Conversión, tratamiento y balance de planta para refinerías e instalaciones de procesamiento convencional.",
     items: [
-      "Refinación de petróleo (licenciada y arte abierto)",
-      "Servicios y fuera de planta",
+      "Refinación de petróleo (tecnologías licenciadas y no licenciadas)",
+      "Servicios y fuera de límite de batería",
       "Eliminación de cuellos de botella y optimización de rendimiento",
     ],
   },

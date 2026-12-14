@@ -3,11 +3,12 @@
 import Link from "next/link";
 import { useI18n } from "@/i18n/LanguageContext";
 
+// Leadership text (title, bio) is in src/i18n/ui-messages.ts under about.leaderTitle / about.leaderBio (EN + ES).
 const leadership = [
   {
     name: "Tariq Al-Omari",
-    title: "Principal Process Engineer",
-    bio: "Tariq Al-Omari brings more than 25 years of process engineering experience across oil, gas, refining, and petrochemical projects worldwide. His career spans principal and senior engineering roles at CB&I Lummus, Worley Parsons Resources and Energy, PDVSA, Chemex Global, and STRIKE, with project experience in the United States, the UAE, Ecuador, and the U.S. Virgin Islands.\n\nTariq has deep technical expertise in gas processing and compression, process simulation, and project execution across the full asset lifecycle — from early feasibility through commissioning. He brings disciplined process engineering and a client-first approach to every engagement.",
+    titleKey: "about.leaderTitle",
+    bioKey: "about.leaderBio",
   },
 ];
 
@@ -40,9 +41,9 @@ export function AboutPageView() {
 
       {/* Leadership */}
       <section className="mt-20" aria-labelledby="leadership-heading">
-        <p className="font-mono-label text-photo-dim">Leadership</p>
+        <p className="font-mono-label text-photo-dim">{t("about.leadershipLabel")}</p>
         <h2 id="leadership-heading" className="font-display mt-4 text-3xl font-light text-photo sm:text-4xl">
-          Our Team
+          {t("about.teamTitle")}
         </h2>
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {leadership.map((person) => (
@@ -57,9 +58,9 @@ export function AboutPageView() {
               <h3 className="font-display mt-5 text-2xl font-light text-[var(--color-text)]">
                 {person.name}
               </h3>
-              <p className="font-mono-label mt-1 text-[var(--color-dim)]">{person.title}</p>
+              <p className="font-mono-label mt-1 text-[var(--color-dim)]">{t(person.titleKey)}</p>
               <p className="mt-5 text-sm leading-relaxed text-[var(--color-muted)] whitespace-pre-line">
-                {person.bio}
+                {t(person.bioKey)}
               </p>
             </div>
           ))}
